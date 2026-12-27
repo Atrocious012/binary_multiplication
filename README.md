@@ -10,6 +10,7 @@ The following are its key features:
 -   Playback controls for navigating through the step-by-step demonstration
 -   Exporting of step-by-step demonstration to a text file
 
+Check the website - https://atrocious012.github.io/binary_multiplication/
    ## Built Using
 
 This project uses **JavaScript** to carry out all the operations and computations on the client-side. Additional libraries and toolkits are enumerated in the following table:
